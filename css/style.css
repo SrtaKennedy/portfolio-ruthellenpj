@@ -1,0 +1,330 @@
+@import url('https://fonts.googleapis.com/css2?family=Elms+Sans:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Press+Start+2P&family=VT323&display=swap');
+
+:root {
+    --primary: #689195;
+    --dark: #050000;
+    --accent: #ab8288;
+    --soft-pink: #cea4a6;
+    --bg-light: #ffcdc5;
+    --text-dark: #050000;
+    --text-light: #ffffff;
+
+    --btn-theme: #121212;
+    --education-desc: #727272;
+
+    --transition: 0.3s;
+
+    --Sans: "Open Sans", sans-serif;
+    --Elms: "Elms Sans", sans-serif;
+    --Start: "Press Start 2P", system-ui;
+    --VT323: "VT323", monospace;
+
+    --bg-mobile: #ffcdc5;
+    --bg-mobile-color: #464646;
+    --border-bg: #464646;
+    --bg-card: #fffff2;
+    --btn-c: #464646;
+    --btn-c-hover: #689195;
+    --btn-a: #5c5c5c86;
+
+    --btn-df: #ffcdc5;
+    --btn-df-bg: #91807e;
+    --btn-df-hover: #c7c7c7;
+
+    --primary-shadow: rgba(104, 145, 149, 0.4);
+
+}
+
+[dark-theme="dark"] {
+    --primary: #ab8288;
+    --dark: #ffffff;
+    --bg-light: #121212; /* Ajuste para conforto visual */
+    --text-dark: #f8f9fa;
+    --soft-pink: #343a40;
+
+    --btn-theme: #ffcdc5;
+    --education-desc: #ffc5d352;
+
+    --bg-mobile: #121212;
+    --bg-mobile-color: #ffcdc5;
+    --border-bg: #ffcdc5;
+    --bg-card: #333333;
+    --btn-c-hover: #ffcdc5;
+    --btn-c: #689195;
+
+    --btn-df: #556c6e;
+    --btn-df-bg: #3f4849;
+    --btn-df-hover: #b8b8b8;
+
+    --primary-shadow: rgba(171, 130, 136, 0.4);
+
+}
+
+body, section, .bg-section {
+    background-color: var(--bg-light) !important;
+    color: var(--text-dark);
+    transition: all 0.3s ease;
+}
+
+/* Garante que o menu não seja transparente */
+.navbar {
+    background-color: var(--bg-light) !important;
+    backdrop-filter: blur(10px); /* Efeito elegante de vidro */
+}
+
+[dark-theme="dark"] .navbar {
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+#theme-toggle {
+    color: var(--btn-theme);
+}
+
+/* Cor dos links do menu para aparecerem no modo escuro */
+.nav-link, .navbar-brand {
+    color: var(--text-dark);
+}
+
+/* Seção Sobre e Habilidades (corrigindo o fundo) */
+.bg-section {
+    background-color: rgba(0, 0, 0, 0.02); /* Um tom levemente diferente para separar seções */
+}
+
+[dark-theme="dark"] .bg-section {
+    background-color: rgba(255, 255, 255, 0.03);
+}
+
+#particles-js {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+
+/* Home */
+.title-home-h1 {
+    font-family: var(--Start);
+    font-size: 30px;
+}
+
+.title-home-p {
+    font-family: var(--VT323);
+    font-size: 25px;
+}
+
+/* Container da Imagem de Perfil */
+.profile-image-container {
+    width: 280px; /* Tamanho fixo para o círculo */
+    height: 280px;
+    border-radius: 50%; /* Círculo perfeito */
+    overflow: hidden; /* Garante que a imagem não saia do círculo */
+    border: 5px solid var(--primary); /* Borda com sua cor principal */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1); /* Sombra elegante */
+    display: flex; /* Para centralizar a imagem dentro do container */
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease; /* Transição para o hover */
+    cursor: grab; /* Indica que é interativo */
+    
+    /* Configuração para o Vanilla-Tilt funcionar bem */
+    transform-style: preserve-3d;
+    transform: perspective(1000px);
+}
+
+.profile-image-container:hover {
+    box-shadow: 0 15px 40px var(--primary-shadow); /* Sombra mais intensa no hover */
+}
+
+.profile-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Recorta a imagem para caber no círculo sem distorcer */
+    /* Para o tilt, queremos que a imagem "pule" */
+    transform: translateZ(20px); 
+}
+
+/* Para o modo escuro */
+[dark-theme="dark"] .profile-image-container {
+    border-color: var(--primary);
+    box-shadow: 0 10px 30px rgba(255, 255, 255, 0.1);
+}
+
+/* Sobre */
+.text-p {
+    font-family: var(--Sans);
+}
+
+/* Formação */
+.education-desc {
+    color: var(--education-desc);
+}
+
+/* Cursor */
+
+.typed-cursor {
+    color: var(--accent-color);
+    font-size: 1.5rem;
+}
+
+/* Projetos */
+
+.project-img-container {
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px 15px 0 0;
+}
+
+.project-overlay {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(104, 145, 149, 0.7); /* Sua cor #689195 */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: 0.3s;
+}
+
+.project-card:hover .project-overlay {
+    opacity: 1;
+}
+
+.card-body {
+    flex: 1 1 auto;
+    padding: var(--bs-card-spacer-y) var(--bs-card-spacer-x);
+    color: var(--bs-card-color);
+    background-color: var(--bg-card);
+} 
+
+.badge-skill {
+    background-color: var(--soft-pink);
+    color: var(--dark);
+    font-weight: 500;
+}
+
+/* Estilização das Badges de Tech */
+/* .badge {
+    background-color: var(--soft-pink);
+    color: var(--dark);
+    font-weight: 500;
+    padding: 6px 12px;
+    border-radius: 20px;
+} */
+
+/* Botão de Link customizado */
+.btn-outline-primary {
+    border-color: var(--primary);
+    color: var(--primary);
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--primary);
+    border-color: var(--primary);
+    color: #fff;
+}
+
+.btn-c {
+    color: var(--btn-c);
+}
+
+.btn-a {
+    color: var(--btn-a);
+    text-decoration: none;
+}
+
+.btn-c:hover{
+    color: var(--btn-c-hover);
+}
+
+a:hover {
+    color: var(--btn-c);
+}
+
+.btn-df {
+    color: var(--text-dark);
+    background-color: var(--btn-df);
+    border: none;
+}
+
+.btn-df:hover{
+    color: var(--btn-df-hover);
+    background-color: var(--btn-df-bg);
+    
+}
+
+/* Modo Escuro para os Cards */
+[dark-theme="dark"] .project-card {
+    background-color: #1e1e1e !important;
+    border: 1px solid rgba(255,255,255,0.1) !important;
+}
+
+[dark-theme="dark"] .project-card .card-title {
+    color: #fff;
+}
+
+[dark-theme="dark"] .project-card .card-text {
+    color: #ccc;
+}
+
+.skill-card {
+    background-color: var(--text-light);
+    color: var(--text-dark);
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    transition: all 0.3s ease;
+    border: 1px solid rgba(0,0,0,0.05);
+    cursor: pointer;
+    transform-style: preserve-3d;
+    transform: perspective(1000px);
+}
+
+.skill-card i,.skill-card p {
+    filter: grayscale(100%); /* Fica cinza por padrão */
+    transition: all 0.3s ease;
+    transform: translateZ(30px); 
+    display: block;
+}
+
+.skill-card:hover {
+    transform: scale(1.1);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    border-color: var(--primary);
+}
+
+.skill-card:hover i {
+    filter: grayscale(0%); /* Ganha cor no hover */
+}
+
+/* Ajuste para o Dark Mode */
+[dark-theme="dark"] .skill-card {
+    background-color: #1e1e1e !important;
+    color: #ffffff !important;
+}
+
+[dark-theme="dark"] .skill-card p {
+    color: #fff;
+}
+
+/* Quando o menu colapsa (Mobile) */
+@media (max-width: 991.98px) {
+    .navbar-collapse {
+        background-color: var(--bg-light);
+        padding: 1rem;
+        border-radius: 10px;
+        margin-top: 10px;
+        box-shadow: 0 10px 15px rgba(0,0,0,0.1);
+    }
+
+    .navbar-toggler {
+	    color: var(--bg-mobile-color);
+    	background-color: var(--bg-mobile);
+        outline: none;
+}
+    
+    .nav-link {
+        padding: 10px 0;
+        border-bottom: 1px solid rgba(0,0,0,0.05);
+    }
+}

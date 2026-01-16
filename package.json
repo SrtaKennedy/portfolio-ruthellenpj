@@ -1,0 +1,19 @@
+{
+  "name": "portfolio",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "animate.css": "^4.1.1",
+    "json-server": "^1.0.0-beta.3",
+    "tsparticles": "^3.9.1",
+    "vanilla-tilt": "^1.8.1"
+  }
+}
