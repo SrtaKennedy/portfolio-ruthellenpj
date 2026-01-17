@@ -3,9 +3,9 @@
 :root {
     --primary: #689195;
     --dark: #050000;
-    --accent: #ab8288;
+    --accent: #d1829b;
     --soft-pink: #cea4a6;
-    --bg-light: #FFD0D0;
+    --bg-light: #e897b1;
     --text-dark: #050000;
     --text-light: #ffffff;
 
@@ -19,7 +19,7 @@
     --Start: "Press Start 2P", system-ui;
     --VT323: "VT323", monospace;
 
-    --bg-mobile: #FFD0D0;
+    --bg-mobile: #e897b1;
     --bg-mobile-color: #464646;
     --border-bg: #464646;
     --bg-card: #fffff2;
@@ -27,29 +27,30 @@
     --btn-c-hover: #689195;
     --btn-a: #5c5c5c86;
 
-    --btn-df: #FFD0D0;
+    --btn-df: #e897b1;
     --btn-df-bg: #91807e;
     --btn-df-hover: #c7c7c7;
+    --menu: ;
 
     --primary-shadow: rgba(104, 145, 149, 0.4);
 
 }
 
 [dark-theme="dark"] {
-    --primary: #ab8288;
+    --primary: #d1829b;
     --dark: #ffffff;
     --bg-light: #121212; /* Ajuste para conforto visual */
     --text-dark: #f8f9fa;
     --soft-pink: #343a40;
 
-    --btn-theme: #FFD0D0;
+    --btn-theme: #e897b1;
     --education-desc: #ffc5d352;
 
     --bg-mobile: #121212;
-    --bg-mobile-color: #FFD0D0;
-    --border-bg: #FFD0D0;
+    --bg-mobile-color: #e897b1;
+    --border-bg: #e897b1;
     --bg-card: #333333;
-    --btn-c-hover: #FFD0D0;
+    --btn-c-hover: #e897b1;
     --btn-c: #689195;
 
     --btn-df: #556c6e;
@@ -283,8 +284,17 @@ a:hover {
 .skill-card i,.skill-card p {
     filter: grayscale(100%); /* Fica cinza por padrão */
     transition: all 0.3s ease;
-    transform: translateZ(30px); 
-    display: block;
+    transform: translateZ(30px);
+    /* display: block; */
+}
+
+.skill-card i {
+    display: inline-block;
+    min-height: 60px; /* Altura mínima para alinhar verticalmente */
+}
+
+.skill-card p {
+    font-size: 0.9rem;
 }
 
 .skill-card:hover {
@@ -333,5 +343,11 @@ a:hover {
     .badge-skill {
         font-size: 0.75rem; /* Diminui um pouco o texto no mobile */
         padding: 0.4em 0.6em; /* Ajusta o respiro interno */
+    }
+    .skill-card {
+        padding: 1.5rem 1rem !important;
+    }
+    .skill-card i {
+        font-size: 2.5rem !important;
     }
 }
