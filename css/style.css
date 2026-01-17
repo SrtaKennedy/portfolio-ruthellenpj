@@ -5,7 +5,7 @@
     --dark: #050000;
     --accent: #ab8288;
     --soft-pink: #cea4a6;
-    --bg-light: #ffcdc5;
+    --bg-light: #FFD0D0;
     --text-dark: #050000;
     --text-light: #ffffff;
 
@@ -19,7 +19,7 @@
     --Start: "Press Start 2P", system-ui;
     --VT323: "VT323", monospace;
 
-    --bg-mobile: #ffcdc5;
+    --bg-mobile: #FFD0D0;
     --bg-mobile-color: #464646;
     --border-bg: #464646;
     --bg-card: #fffff2;
@@ -27,7 +27,7 @@
     --btn-c-hover: #689195;
     --btn-a: #5c5c5c86;
 
-    --btn-df: #ffcdc5;
+    --btn-df: #FFD0D0;
     --btn-df-bg: #91807e;
     --btn-df-hover: #c7c7c7;
 
@@ -42,14 +42,14 @@
     --text-dark: #f8f9fa;
     --soft-pink: #343a40;
 
-    --btn-theme: #ffcdc5;
+    --btn-theme: #FFD0D0;
     --education-desc: #ffc5d352;
 
     --bg-mobile: #121212;
-    --bg-mobile-color: #ffcdc5;
-    --border-bg: #ffcdc5;
+    --bg-mobile-color: #FFD0D0;
+    --border-bg: #FFD0D0;
     --bg-card: #333333;
-    --btn-c-hover: #ffcdc5;
+    --btn-c-hover: #FFD0D0;
     --btn-c: #689195;
 
     --btn-df: #556c6e;
@@ -181,7 +181,10 @@ body, section, .bg-section {
 
 .project-overlay {
     position: absolute;
-    top: 0; left: 0; width: 100%; height: 100%;
+    top: 0; 
+    left: 0; 
+    width: 100%; 
+    height: 100%;
     background: rgba(104, 145, 149, 0.7); /* Sua cor #689195 */
     display: flex;
     align-items: center;
@@ -207,14 +210,6 @@ body, section, .bg-section {
     font-weight: 500;
 }
 
-/* Estilização das Badges de Tech */
-/* .badge {
-    background-color: var(--soft-pink);
-    color: var(--dark);
-    font-weight: 500;
-    padding: 6px 12px;
-    border-radius: 20px;
-} */
 
 /* Botão de Link customizado */
 .btn-outline-primary {
@@ -293,7 +288,7 @@ a:hover {
 }
 
 .skill-card:hover {
-    transform: scale(1.1);
+    transform: scale(1);
     box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
     border-color: var(--primary);
 }
@@ -331,5 +326,12 @@ a:hover {
     .nav-link {
         padding: 10px 0;
         border-bottom: 1px solid rgba(0,0,0,0.05);
+    }
+}
+
+@media (max-width: 576px) {
+    .badge-skill {
+        font-size: 0.75rem; /* Diminui um pouco o texto no mobile */
+        padding: 0.4em 0.6em; /* Ajusta o respiro interno */
     }
 }
