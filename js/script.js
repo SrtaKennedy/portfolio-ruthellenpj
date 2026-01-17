@@ -1,33 +1,4 @@
-// 2. Dark Mode 
-// 1. Seleção dos elementos (Desktop e Mobile)
-// const toggleBtn = document.getElementById('theme-toggle');
-// const htmlElement = document.documentElement;
-// const icon = toggleBtn.querySelector('i');
 
-// // 1. Verificação Inicial (Ao carregar a página)
-// const savedTheme = localStorage.getItem('theme');
-
-// if (savedTheme === 'dark') {
-//     htmlElement.setAttribute('dark-theme', 'dark');
-//     icon.classList.replace('bi-moon-stars-fill', 'bi-sun-fill');
-// }
-
-// // 2. Evento de Clique
-// toggleBtn.addEventListener('click', () => {
-//     const isDark = htmlElement.getAttribute('dark-theme') === 'dark';
-    
-//     if (isDark) {
-//         // Mudar para Light
-//         htmlElement.setAttribute('dark-theme', 'light');
-//         icon.classList.replace('bi-sun-fill', 'bi-moon-stars-fill');
-//         localStorage.setItem('theme', 'light');
-//     } else {
-//         // Mudar para Dark
-//         htmlElement.setAttribute('dark-theme', 'dark');
-//         icon.classList.replace('bi-moon-stars-fill', 'bi-sun-fill');
-//         localStorage.setItem('theme', 'dark');
-//     }
-// });
 
 const toggleBtn = document.getElementById('theme-toggle');
 const htmlElement = document.documentElement;
@@ -84,7 +55,6 @@ const sr = ScrollReveal({
     distance: '60px',
     duration: 2000,
     delay: 200,
-    reset: true // Anima toda vez que passa (pode tirar se quiser só uma vez)
 });
 
 sr.reveal('#home h1', {}); 
@@ -95,10 +65,6 @@ particlesJS("particles-js", {
     "particles": {
         "number": {
             "value": 50,
-            "density": {
-                "enable": true,
-                "value_area": 800
-            }
         },
         "color": {
             "value": "#faf6c2"
@@ -124,7 +90,7 @@ particlesJS("particles-js", {
                         "enable": true,
                         "speed": 1,
                         "direction": "none",
-                        "outMode": "bounce",
+                        "outMode": "out",
                     }
     },
     // "interactivity": {
