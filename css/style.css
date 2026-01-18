@@ -33,7 +33,7 @@
     --menu: ;
 
     --primary-shadow: rgba(104, 145, 149, 0.4);
-    --navbar: #F5E7C6;
+    --navbar: rgba(245, 231, 198, 0.8)
     --collapse: #f3e7ce;
 
 }
@@ -79,15 +79,57 @@ body, section, .bg-section {
 
 /* Garante que o menu não seja transparente */
 .navbar {
-    background-color: var(--navbar);
-    backdrop-filter: blur(10px); /* Efeito elegante de vidro */
+    /* background-color: var(--navbar);
+    backdrop-filter: blur(10px); Efeito elegante de vidro */
+
+    background: var(--navbar) !important; /* Transparência leve */
+    backdrop-filter: blur(15px);
+    border-radius: 50px;
+    margin: 20px auto; /* Afasta do topo */
+    width: 90%; /* Não encosta nas bordas */
+    max-width: 1100px;
+    padding: 0.5rem 1.5rem !important;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    transition: all 0.4s ease;
 }
-#navbarContent {
+
+.nav-link {
+    font-weight: 500;
+    padding: 0.6rem 1.2rem !important;
+    border-radius: 30px;
+    transition: 0.3s;
+    display: flex;
+    align-items: center;
+}
+
+.nav-link:hover, .nav-link.active {
+    background: var(--primary); /* Sua cor principal */
+    color: white !important;
+}
+
+/* #navbarContent {
     background-color: var(--collapse);
+} */
+
+/* Botão de Tema Estilo Imagem */
+.btn-theme-pill {
+    background: var(--bg-mobile); /* Cor roxa/gradiente da foto */
+    border: none;
+    color: white;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 10px rgba(193, 66, 108, 0.3);
 }
 
 [dark-theme="dark"] .navbar {
-    border-bottom: 1px solid rgba(255,255,255,0.1);
+    /* border-bottom: 1px solid rgba(255,255,255,0.1); */
+
+    background: rgba(30, 30, 30, 0.8) !important;
+    border-color: rgba(255, 255, 255, 0.1);
 }
 
 #theme-toggle {
@@ -328,22 +370,33 @@ a:hover {
 /* Quando o menu colapsa (Mobile) */
 @media (max-width: 991.98px) {
     .navbar-collapse {
-        background-color: var(--bg-light);
+        /* background-color: var(--bg-light);
         padding: 1rem;
         border-radius: 10px;
         margin-top: 10px;
-        box-shadow: 0 10px 15px rgba(0,0,0,0.1);
+        box-shadow: 0 10px 15px rgba(0,0,0,0.1); */
+
+        background: transparent !important;
+        box-shadow: none !important;
+        margin-top: 20px;
     }
 
     .navbar-toggler {
-	    color: var(--bg-mobile-color);
+	    /* color: var(--bg-mobile-color);
     	background-color: var(--bg-mobile);
-        outline: none;
+        outline: none; */
+
+        background: var(--bg-mobile-color); /* Usa a cor do seu card */
+        padding: 20px;
+        border-radius: 20px;
+        border: 1px solid rgba(255, 255, 255, 0.1);
 }
     
     .nav-link {
-        padding: 10px 0;
-        border-bottom: 1px solid rgba(0,0,0,0.05);
+        /* padding: 10px 0;
+        border-bottom: 1px solid rgba(0,0,0,0.05); */
+        border-bottom: none !important;
+        margin-bottom: 5px;
     }
 }
 
