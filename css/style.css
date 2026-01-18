@@ -33,6 +33,8 @@
     --menu: ;
 
     --primary-shadow: rgba(104, 145, 149, 0.4);
+    --navbar: #F5E7C6;
+    --collapse: #f3e7ce;
 
 }
 
@@ -58,6 +60,9 @@
     --btn-df-hover: #b8b8b8;
 
     --primary-shadow: rgba(171, 130, 136, 0.4);
+    --navbar: #292b2e;
+
+    --collapse: #333435;
 
 }
 
@@ -74,8 +79,11 @@ body, section, .bg-section {
 
 /* Garante que o menu não seja transparente */
 .navbar {
-    background-color: var(--bg-light) !important;
+    background-color: var(--navbar);
     backdrop-filter: blur(10px); /* Efeito elegante de vidro */
+}
+#navbarContent {
+    background-color: var(--collapse);
 }
 
 [dark-theme="dark"] .navbar {
