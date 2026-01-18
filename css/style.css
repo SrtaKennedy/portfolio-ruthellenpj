@@ -79,8 +79,8 @@ body, section, .bg-section {
 
 /* Garante que o menu não seja transparente */
 .navbar {
-    /* background-color: var(--navbar);
-    backdrop-filter: blur(10px); Efeito elegante de vidro */
+    /* background-color: var(--navbar); */
+    /* backdrop-filter: blur(10px); Efeito elegante de vidro  */
 
     background: var(--navbar) !important; /* Transparência leve */
     backdrop-filter: blur(15px);
@@ -129,7 +129,7 @@ body, section, .bg-section {
     /* border-bottom: 1px solid rgba(255,255,255,0.1); */
 
     background: rgba(30, 30, 30, 0.8) !important;
-    border-color: rgba(255, 255, 255, 0.1);
+    border-color: rgba(255, 255, 255, 0.288);
 }
 
 #theme-toggle {
