@@ -3,12 +3,17 @@
 const toggleBtn = document.getElementById('theme-toggle');
 const htmlElement = document.documentElement;
 const icon = toggleBtn.querySelector('i');
+const themeText = toggleBtn.querySelector('.theme-text');
 
 // Função para aplicar o tema e trocar o ícone
 function applyTheme(theme) {
     htmlElement.setAttribute('dark-theme', theme);
     localStorage.setItem('theme', theme);
     icon.className = (theme === 'dark') ? 'bi bi-sun-fill' : 'bi bi-moon-fill';
+    
+    if (themeText) {
+        themeText.textContent = (theme === 'dark') ? 'Modo Claro' : 'Modo Escuro';
+    }
 }
 
 // Inicialização
