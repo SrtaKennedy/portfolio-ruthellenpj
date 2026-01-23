@@ -66,5 +66,6 @@ git clone [https://github.com/seu-usuario/seu-repositorio.git](https://github.co
 
 <p align="center">Este projeto é de Código Aberto sob a licença MIT. Sinta-se à vontade para usar, estudar e modificar.</p>
 
-![App Screenshot](https://github.com/user-attachments/assets/3d79bdf0-c617-499b-81b2-f2ab1b40a3b6)
+
+![AppScreenshot](https://github.com/user-attachments/assets/3d79bdf0-c617-499b-81b2-f2ab1b40a3b6)
 
