@@ -13,7 +13,7 @@ Este é o meu portfolio profissional, desenvolvido para consolidar minha trajet�
 
 ## 🌟 Funcionalidades Principais
 
-- **Modo Escuro (Dark Mode):** Implementado via `data-theme` e CSS Variables, com persistência no `localStorage`.
+- **Modo Escuro (Dark Mode):** Implementado via `dark-theme` e CSS Variables, com persistência no `localStorage`.
 - **Navegação Dinâmica:** Menu fixo com fechamento automático em dispositivos móveis e rolagem suave.
 - **Interatividade 3D:** Cards de habilidades e imagem de perfil que reagem ao movimento do mouse.
 - **Layout Responsivo:** Estrutura otimizada para Desktops, Tablets e Smartphones.
