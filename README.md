@@ -52,8 +52,7 @@ Durante o desenvolvimento, apliquei os seguintes conceitos de robustez:
 
 ````bash
 
-git clone 
- [https://github.com/SrtaKennedy/portfolio-ruthellenpj.git]
+git clone https://github.com/SrtaKennedy/portfolio-ruthellenpj.git
 
 ````
 
